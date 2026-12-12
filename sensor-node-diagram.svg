@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 315" fill="none">
+  <defs>
+    <linearGradient id="edgeBg" x1="0" y1="0" x2="420" y2="315" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071127" />
+      <stop offset="100%" stop-color="#0c0824" />
+    </linearGradient>
+    <linearGradient id="edgeTrace" x1="70" y1="60" x2="350" y2="255" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00e5ff" />
+      <stop offset="50%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+  </defs>
+  <rect width="420" height="315" fill="url(#edgeBg)" />
+  <g stroke="rgba(59,130,246,0.16)" stroke-width="1">
+    <line x1="0" y1="63" x2="420" y2="63" />
+    <line x1="0" y1="126" x2="420" y2="126" />
+    <line x1="0" y1="189" x2="420" y2="189" />
+    <line x1="0" y1="252" x2="420" y2="252" />
+    <line x1="84" y1="0" x2="84" y2="315" />
+    <line x1="168" y1="0" x2="168" y2="315" />
+    <line x1="252" y1="0" x2="252" y2="315" />
+    <line x1="336" y1="0" x2="336" y2="315" />
+  </g>
+  <rect x="135" y="82" width="150" height="150" rx="18" fill="rgba(10, 18, 42, 0.9)" stroke="url(#edgeTrace)" stroke-width="2" />
+  <rect x="165" y="112" width="90" height="90" rx="10" fill="rgba(0, 229, 255, 0.06)" stroke="#00e5ff" stroke-width="1.5" stroke-dasharray="6 4" />
+  <circle cx="210" cy="157" r="24" stroke="#8b5cf6" stroke-width="2" fill="rgba(139, 92, 246, 0.14)" />
+  <circle cx="210" cy="157" r="8" fill="#00e5ff" />
+  <path d="M90 157H135M285 157H330M210 38V82M210 232V276" stroke="url(#edgeTrace)" stroke-width="2" stroke-linecap="round" />
+  <path d="M110 112H135M285 112H310M110 202H135M285 202H310" stroke="rgba(0,229,255,0.45)" stroke-width="1.5" stroke-linecap="round" />
+  <circle cx="90" cy="157" r="4" fill="#00e5ff" />
+  <circle cx="330" cy="157" r="4" fill="#8b5cf6" />
+  <circle cx="210" cy="38" r="4" fill="#3b82f6" />
+  <circle cx="210" cy="276" r="4" fill="#00e5ff" />
+</svg>

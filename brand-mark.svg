@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="ngBrandGrad" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00e5ff" />
+      <stop offset="55%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+  </defs>
+  <polygon points="32,4 56,18 56,46 32,60 8,46 8,18" stroke="url(#ngBrandGrad)" stroke-width="2.5" fill="rgba(5, 11, 28, 0.9)" />
+  <path d="M21 43V21L43 43V21" stroke="url(#ngBrandGrad)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="21" cy="21" r="2.8" fill="#00e5ff" />
+  <circle cx="43" cy="43" r="2.8" fill="#3b82f6" />
+  <circle cx="43" cy="21" r="2.8" fill="#8b5cf6" />
+  <circle cx="21" cy="43" r="2.8" fill="#00e5ff" />
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" fill="none">
+  <path d="M0 40H48L64 56H120" stroke="rgba(0,229,255,0.12)" stroke-width="1" />
+  <path d="M160 112H108L92 96H32" stroke="rgba(59,130,246,0.12)" stroke-width="1" />
+  <path d="M40 0V32L56 48V160" stroke="rgba(139,92,246,0.1)" stroke-width="1" />
+  <circle cx="120" cy="56" r="2.5" fill="rgba(0,229,255,0.22)" />
+  <circle cx="32" cy="96" r="2.5" fill="rgba(59,130,246,0.22)" />
+  <circle cx="56" cy="48" r="2" fill="rgba(139,92,246,0.2)" />
+</svg>
